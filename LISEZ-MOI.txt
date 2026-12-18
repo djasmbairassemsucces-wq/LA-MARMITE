@@ -1,0 +1,13 @@
+LA MARMITE - Site de démonstration (vert et or) - version allégée pour téléphone
+
+1. Dézippe, ouvre le dossier dans VS Code, pousse sur GitHub, puis déploie sur Cloudflare Pages
+   (le fichier _headers règle le cache tout seul, ne le supprime pas).
+2. Numéro WhatsApp des réservations : ligne NUMERO_WHATSAPP au début de script.js (indicatif 235 + numéro, sans le +).
+   Il est provisoire pour que tes tests n'envoient rien au restaurant.
+3. Photos : dossier images/ (format .webp). Remplace une photo en gardant le même nom de fichier.
+   Les plats se modifient directement dans index.html (sections "Sélection du chef" et "Nos créations").
+   Après un remplacement de fichier, fais un rechargement forcé : le cache garde les médias 24 h.
+4. Vidéos : video/hero-m.mp4 (accueil, téléphone), video/hero.mp4 (accueil, ordinateur), video/ambiance.mp4 (section "Un cadre d'exception").
+   Le dégradé sombre est déjà intégré dans les vidéos d'accueil.
+5. À vérifier avec le restaurant avant de présenter : les prix des trois plats du chef, les noms donnés aux plats
+   de "Nos créations" (déduits des photos), l'adresse (quartier Kabalaye) et les horaires.

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Marmite | Restaurant, café et boulangerie à N’Djamena</title>
+<meta name="description" content="La Marmite réunit restaurant, café et boulangerie pour une expérience gourmande unique à N’Djamena. Réservez votre table par WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="image" href="images/logo.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap"></noscript>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="charge">
+
+<div class="rideau" id="rideau"><div class="rideau-in"><img src="images/logo.webp" alt="La Marmite"><span class="trait"></span><p class="invite">Une expérience à vivre avec le son</p><button class="btn" id="entrerSon" type="button">Entrer avec le son</button><button class="lien" id="entrerMuet" type="button">Entrer sans le son</button></div></div>
+<div class="progres" id="progres" aria-hidden="true"></div>
+
+
+<header class="nav" id="nav">
+  <a class="logo" href="#haut" aria-label="La Marmite, accueil"><img src="images/logo.webp" alt="La Marmite"></a>
+  <nav class="liens" aria-label="Navigation">
+    <a href="#univers">L’univers</a><a href="#carte">La carte</a><a href="#ambiance">Le cadre</a><a href="#reservation">Contact</a>
+  </nav>
+  <a class="btn petit nav-cta" href="#reservation">Réserver</a>
+  <button class="son coupe" id="son" type="button" aria-label="Activer la musique" aria-pressed="false"><i></i><i></i><i></i></button>
+  <button class="burger" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span></button>
+</header>
+<div class="mobile" id="mobile">
+  <a href="#univers">L’univers</a><a href="#carte">La carte</a><a href="#ambiance">Le cadre</a><a href="#reservation">Contact</a>
+  <a class="btn" href="#reservation">Réserver une table</a>
+</div>
+
+<section class="hero" id="haut">
+  <div class="flou" aria-hidden="true"></div>
+  <div class="fenetre"><video class="film" id="film" muted loop playsinline preload="auto" aria-hidden="true"></video></div>
+  <div class="hero-in" id="heroIn">
+    <p class="eyebrow">Restaurant · Café · Boulangerie</p>
+    <h1><span class="mot"><i style="--i:0">Des</i></span> <span class="mot"><i style="--i:1">saveurs</i></span> <span class="mot"><i style="--i:2">qui</i></span><br><span class="mot"><i style="--i:3">éveillent</i></span> <span class="mot"><i style="--i:4">vos</i></span> <span class="mot"><i class="or" style="--i:5">sens.</i></span></h1>
+    <p class="sous">Une table d’exception à N’Djamena, où cuisine savoureuse, café raffiné et boulangerie artisanale se rencontrent dans un cadre chaleureux.</p>
+    <div class="actions"><a class="btn" href="#reservation">Réserver une table</a><a class="btn contour" href="#carte">Découvrir la carte</a></div>
+  </div>
+  <a class="indic" href="#univers" aria-label="Faire défiler"><span></span></a>
+</section>
+
+<div class="ruban" aria-hidden="true"><div class="defile">
+  <span>Restaurant • Café • Boulangerie • Cadre d’exception •</span><span>Restaurant • Café • Boulangerie • Cadre d’exception •</span><span>Restaurant • Café • Boulangerie • Cadre d’exception •</span><span>Restaurant • Café • Boulangerie • Cadre d’exception •</span>
+  <span>Restaurant • Café • Boulangerie • Cadre d’exception •</span><span>Restaurant • Café • Boulangerie • Cadre d’exception •</span><span>Restaurant • Café • Boulangerie • Cadre d’exception •</span><span>Restaurant • Café • Boulangerie • Cadre d’exception •</span>
+</div></div>
+
+<section class="bloc" id="univers">
+  <p class="eyebrow rev">Trois univers</p>
+  <h2 class="rev">Une seule destination gourmande</h2>
+  <span class="filet rev"></span>
+  <div class="trio">
+    <article class="carte-u">
+      <div class="cadre rev"><div class="ph"><img src="images/univers/restaurant.webp" alt="Brochettes grillées et sauce fraîche" loading="lazy" decoding="async"></div></div>
+      <h3 class="rev">Restaurant</h3>
+      <p class="rev">Une cuisine internationale préparée avec des ingrédients frais et un savoir-faire unique.</p>
+    </article>
+    <article class="carte-u">
+      <div class="cadre rev" style="--d:.15s"><div class="ph"><img src="images/univers/cafe.webp" alt="Café crème et chocolat" loading="lazy" decoding="async"></div></div>
+      <h3 class="rev">Café</h3>
+      <p class="rev">Un café raffiné, à savourer au fil de la journée dans une ambiance chaleureuse.</p>
+    </article>
+    <article class="carte-u">
+      <div class="cadre rev" style="--d:.3s"><div class="ph"><img src="images/univers/boulangerie.webp" alt="Pains et viennoiseries artisanales" loading="lazy" decoding="async"></div></div>
+      <h3 class="rev">Boulangerie</h3>
+      <p class="rev">Pains et viennoiseries artisanales, pour accompagner chaque moment de la journée.</p>
+    </article>
+  </div>
+</section>
+
+<section class="bloc" id="carte">
+  <p class="eyebrow rev">Sélection du chef</p>
+  <h2 class="rev">Les plats préférés de nos clients</h2>
+  <span class="filet rev"></span>
+  <p class="lead rev">Préparés avec passion chaque jour, avec des ingrédients frais et de qualité.</p>
+  <div class="chef">
+    <article class="plat">
+      <div class="cadre rev"><div class="ph"><img src="images/plats/chef-salade.webp" alt="Salade verte" loading="lazy" decoding="async"></div></div>
+      <div class="plat-t rev"><h3>Salade verte</h3><p>Laitue, concombre, tomates, vinaigrette.</p><p class="prix">6 000 <small>CFA</small></p></div>
+    </article>
+    <article class="plat">
+      <div class="cadre rev" style="--d:.15s"><div class="ph"><img src="images/plats/chef-alfredo.webp" alt="Pâtes Alfredo au poulet grillé" loading="lazy" decoding="async"></div></div>
+      <div class="plat-t rev"><h3>Alfredo</h3><p>Pâtes, sauce Alfredo crémeuse, parmesan, persil.</p><p class="prix">7 000 <small>CFA</small></p></div>
+    </article>
+    <article class="plat">
+      <div class="cadre rev" style="--d:.3s"><div class="ph"><img src="images/plats/chef-steak.webp" alt="Steak de bœuf grillé" loading="lazy" decoding="async"></div></div>
+      <div class="plat-t rev"><h3>Steak de bœuf</h3><p>Bœuf grillé, beurre, herbes, poivre.</p><p class="prix">15 000 <small>CFA</small></p></div>
+    </article>
+  </div>
+
+  <h3 class="sous-titre rev">Nos créations</h3>
+  <div class="galerie">
+    <figure class="tuile rev"><img src="images/plats/pates-poulet.webp" alt="Pâtes sauce tomate et poulet grillé" loading="lazy" decoding="async"><figcaption>Pâtes au poulet grillé</figcaption></figure>
+    <figure class="tuile rev"><img src="images/plats/salade-feta.webp" alt="Salade fraîcheur à la feta" loading="lazy" decoding="async"><figcaption>Salade fraîcheur, feta</figcaption></figure>
+    <figure class="tuile rev"><img src="images/plats/houmous-naan.webp" alt="Houmous et pain naan" loading="lazy" decoding="async"><figcaption>Houmous et pain naan</figcaption></figure>
+    <figure class="tuile rev"><img src="images/plats/burger.webp" alt="Burger maison et frites" loading="lazy" decoding="async"><figcaption>Burger maison</figcaption></figure>
+    <figure class="tuile rev"><img src="images/plats/pizza.webp" alt="Pizza au bœuf et aux olives" loading="lazy" decoding="async"><figcaption>Pizza bœuf et olives</figcaption></figure>
+    <figure class="tuile rev"><img src="images/plats/frites.webp" alt="Frites croustillantes" loading="lazy" decoding="async"><figcaption>Frites croustillantes</figcaption></figure>
+  </div>
+</section>
+
+<section class="bloc ambiance" id="ambiance">
+  <div class="amb-texte">
+    <p class="eyebrow rev">Le cadre</p>
+    <h2 class="rev">Un cadre d’exception</h2>
+    <span class="filet rev"></span>
+    <p class="lead rev">Entre verdure, dorures et lumière chaude, La Marmite est le lieu idéal pour vos moments importants.</p>
+    <ul class="points">
+      <li class="rev">Réunions et évènements de tout genre</li>
+      <li class="rev" style="--d:.1s">Sorties en famille</li>
+      <li class="rev" style="--d:.2s">Moments à deux</li>
+    </ul>
+    <a class="btn rev" href="#reservation">Réserver pour un évènement</a>
+  </div>
+  <div class="arche rev"><video id="vAmb" data-src="video/ambiance.mp4" poster="video/ambiance-poster.webp" muted loop playsinline preload="none" aria-hidden="true"></video></div>
+</section>
+
+<section class="bloc" id="reservation">
+  <p class="eyebrow rev">Réservation</p>
+  <h2 class="rev">Réservez votre table</h2>
+  <span class="filet rev"></span>
+  <div class="resa">
+    <div class="infos rev">
+      <h4>Horaires</h4>
+      <p>Ouvert tous les jours<br>De 8 h à minuit</p>
+      <h4>Téléphone</h4>
+      <p><a href="tel:+23561686869">+235 61 68 68 69</a><br><a href="tel:+23561803636">+235 61 80 36 36</a></p>
+      <h4>Adresse</h4>
+      <p>Quartier Kabalaye, en face du rond-point Fontaine de l’Union<br>N’Djamena, Tchad</p>
+    </div>
+    <form id="form" class="rev" novalidate>
+      <div class="row">
+        <div><label for="nom">Votre nom</label><input id="nom" type="text" autocomplete="name" placeholder="Ex : Amina Mahamat"></div>
+        <div><label for="tel">Votre téléphone</label><input id="tel" type="tel" autocomplete="tel" placeholder="Ex : 66 00 00 00"></div>
+      </div>
+      <div class="row">
+        <div><label for="date">Date</label><input id="date" type="date"></div>
+        <div><label for="heure">Heure</label><input id="heure" type="time" value="20:00"></div>
+      </div>
+      <div class="row">
+        <div><label for="pers">Nombre de personnes</label>
+          <select id="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>Plus de 10</option></select></div>
+        <div><label for="occ">Occasion</label>
+          <select id="occ"><option>Repas</option><option>Café et pâtisserie</option><option>Anniversaire</option><option>Réunion ou évènement</option><option>Autre</option></select></div>
+      </div>
+      <label for="note">Précisions (facultatif)</label>
+      <textarea id="note" placeholder="Ex : table calme, gâteau d’anniversaire…"></textarea>
+      <p class="erreur" id="erreur" role="alert"></p>
+      <button class="btn envoyer" type="submit">Envoyer ma demande par WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <img src="images/logo.webp" alt="La Marmite">
+  <p>Restaurant · Café · Boulangerie, N’Djamena</p>
+  <p class="copy">© 2026 La Marmite</p>
+</footer>
+
+<audio id="musique" loop preload="none"></audio>
+<script src="script.js"></script>
+</body>
+</html>
